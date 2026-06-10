@@ -1,0 +1,152 @@
+{
+  "version": 1,
+  "locale": "en_GB",
+  "platform": "4.5.1",
+  "metadata": {
+    "appmode": "quarto-static",
+    "primary_rmd": "index.qmd",
+    "primary_html": null,
+    "content_category": null,
+    "has_parameters": false
+  },
+  "quarto": {
+    "version": "1.9.37",
+    "engines": ["markdown"]
+  },
+  "packages": null,
+  "files": {
+    "_quarto.yml": {
+      "checksum": "82e9399864d16632684dd4fc11afdca1"
+    },
+    "_site/content/example_submission.html": {
+      "checksum": "3ce5f654f6fce56baf1f4b75849290a1"
+    },
+    "_site/content/form_questions.html": {
+      "checksum": "b9a85d8b6f75d0e9048af5470348d9ef"
+    },
+    "_site/content/one_pager.html": {
+      "checksum": "28fb45341669bbda1de9eff022fe9a1a"
+    },
+    "_site/data/ai_ideas_scoring_template.csv": {
+      "checksum": "8715cdd1352fb0ad40aac28de4cec1ce"
+    },
+    "_site/example.html": {
+      "checksum": "b903928eee55b0f7e6091f9d445b04bb"
+    },
+    "_site/form.html": {
+      "checksum": "c5ca9b17981397da5f1d7f4f6159ae32"
+    },
+    "_site/index.html": {
+      "checksum": "6d6b629a429d35384d08e8fbaf6bd728"
+    },
+    "_site/prompts/01_codex_build_quarto_site.html": {
+      "checksum": "6299a64878612b5a6fe9d39610fa7a81"
+    },
+    "_site/scoring.html": {
+      "checksum": "7d10f283876e5d649aebebc27ca2b2a8"
+    },
+    "_site/search.json": {
+      "checksum": "fe70e72be72bff5446eaac81e17f95a0"
+    },
+    "_site/site_libs/bootstrap/bootstrap-a0f9fd0d421825b736dc1bbcbcba2219.min.css": {
+      "checksum": "a0f9fd0d421825b736dc1bbcbcba2219"
+    },
+    "_site/site_libs/bootstrap/bootstrap-icons.css": {
+      "checksum": "886da841d7421705f715f600c5ff11bb"
+    },
+    "_site/site_libs/bootstrap/bootstrap-icons.woff": {
+      "checksum": "efe54401ef52214fd3b701e23ff88c5f"
+    },
+    "_site/site_libs/bootstrap/bootstrap.min.js": {
+      "checksum": "e2b09c06f0e714b6144a6788a28e3950"
+    },
+    "_site/site_libs/clipboard/clipboard.min.js": {
+      "checksum": "15f52a1ee547f2bdd46e56747332ca2d"
+    },
+    "_site/site_libs/quarto-diagram/mermaid-init.js": {
+      "checksum": "35cf34474c6b3cb3e659633a985a71cd"
+    },
+    "_site/site_libs/quarto-diagram/mermaid.css": {
+      "checksum": "0aeecd8a816e25e43a41943c6146c2b7"
+    },
+    "_site/site_libs/quarto-diagram/mermaid.min.js": {
+      "checksum": "b083b6bcb3a68ca7b61312fef800366f"
+    },
+    "_site/site_libs/quarto-html/anchor.min.js": {
+      "checksum": "91bcf6cd1fd88fec3f109811e5fc3546"
+    },
+    "_site/site_libs/quarto-html/popper.min.js": {
+      "checksum": "3a4a291ccf3f1ea0f82b641542fd3827"
+    },
+    "_site/site_libs/quarto-html/quarto-syntax-highlighting-7f8f88aac4f3542376d5c11b86a4c14d.css": {
+      "checksum": "7f8f88aac4f3542376d5c11b86a4c14d"
+    },
+    "_site/site_libs/quarto-html/quarto.js": {
+      "checksum": "6f4245742deb3cc92337dbe2701ccfe1"
+    },
+    "_site/site_libs/quarto-html/tabsets/tabsets.js": {
+      "checksum": "e8d6a8862b33ccc461f8fd532e05b365"
+    },
+    "_site/site_libs/quarto-html/tippy.css": {
+      "checksum": "ebd6f8ce46a677e1a4f5f8a8317109a9"
+    },
+    "_site/site_libs/quarto-html/tippy.umd.min.js": {
+      "checksum": "d828775275749701b48bd9d958814111"
+    },
+    "_site/site_libs/quarto-html/zenscroll-min.js": {
+      "checksum": "717c95813ddfc3d41e98c26642fc1372"
+    },
+    "_site/site_libs/quarto-nav/headroom.min.js": {
+      "checksum": "ace0360e576db9b6e7df48ac68ddbbf4"
+    },
+    "_site/site_libs/quarto-nav/quarto-nav.js": {
+      "checksum": "12d334846b27bdb493298c08277bdf7f"
+    },
+    "_site/site_libs/quarto-search/autocomplete.umd.js": {
+      "checksum": "b514204f2ef1ca7a8e2ad4579d263504"
+    },
+    "_site/site_libs/quarto-search/fuse.min.js": {
+      "checksum": "de7d60e4a6881074275feca14b84a49d"
+    },
+    "_site/site_libs/quarto-search/quarto-search.js": {
+      "checksum": "9c992af743ca88c8c5f650cf312c4e61"
+    },
+    "_site/styles.css": {
+      "checksum": "b5af465feb1fe7123dd0788a81102d68"
+    },
+    "content/example_submission.md": {
+      "checksum": "0cfeb23fb58854d2a001e2ea41633f5c"
+    },
+    "content/form_questions.md": {
+      "checksum": "34f5bcd701eeb2e33a02b3c24b19cc13"
+    },
+    "content/one_pager.md": {
+      "checksum": "013366467aabc871d7a2ad639c4ff6f2"
+    },
+    "data/ai_ideas_scoring_template.csv": {
+      "checksum": "8715cdd1352fb0ad40aac28de4cec1ce"
+    },
+    "example.qmd": {
+      "checksum": "6557b440cffe7dc1a2f17430ab061b9c"
+    },
+    "form.qmd": {
+      "checksum": "e88e9219d5929581c3267bb4946a177f"
+    },
+    "index.qmd": {
+      "checksum": "49deb91ca3108903149bf4b26dde5b92"
+    },
+    "prompts/01_codex_build_quarto_site.md": {
+      "checksum": "5a2e8a202d9227f7f3d09b9b68c610a6"
+    },
+    "README.md": {
+      "checksum": "4f63719a2203fbe57958395e33350000"
+    },
+    "scoring.qmd": {
+      "checksum": "e2ef9ec6304c8a105f02917ffad666ef"
+    },
+    "styles.css": {
+      "checksum": "b5af465feb1fe7123dd0788a81102d68"
+    }
+  },
+  "users": null
+}

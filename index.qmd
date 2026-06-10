@@ -1,0 +1,26 @@
+---
+title: "AI Ideas Form"
+description: "Helping GSMA Intelligence identify practical AI opportunities."
+---
+
+::: {.page-intro}
+This internal site explains the AI ideas process, gives colleagues a clear route to submit suggestions, and shows how ideas can later be reviewed.
+:::
+
+::: {.quick-actions}
+[Submit an idea](form.qmd){.btn .btn-primary}
+[View example](example.qmd){.btn .btn-outline-primary}
+[See scoring framework](scoring.qmd){.btn .btn-outline-secondary}
+:::
+
+## From idea to review
+
+```{mermaid}
+flowchart LR
+  A["Spot a practical problem"] --> B["Submit an idea"]
+  B --> C["Collect in a shared repository"]
+  C --> D["Review impact, feasibility, risk and readiness"]
+  D --> E["Prioritise pilots and shared learning"]
+```
+
+{{< include content/one_pager.md >}}

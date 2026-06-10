@@ -1,0 +1,31 @@
+project:
+  type: website
+  output-dir: _site
+  resources:
+    - data/ai_ideas_scoring_template.csv
+
+website:
+  title: "GSMA Intelligence AI Ideas Form"
+  navbar:
+    left:
+      - text: "Home"
+        href: index.qmd
+      - text: "Submit an idea"
+        href: form.qmd
+      - text: "Example submission"
+        href: example.qmd
+      - text: "Scoring framework"
+        href: scoring.qmd
+  page-footer:
+    left: "GSMA Intelligence internal AI ideas form"
+    right: "Built with Quarto"
+
+format:
+  html:
+    theme: cosmo
+    css: styles.css
+    toc: true
+    toc-location: right
+    smooth-scroll: true
+    link-external-newwindow: true
+    page-layout: article

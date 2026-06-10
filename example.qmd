@@ -1,0 +1,10 @@
+---
+title: "Example submission"
+description: "A worked example showing the level of detail that is useful."
+---
+
+::: {.page-intro}
+This example shows the type of practical, specific submission that would be helpful. It is not intended to be a perfect technical proposal.
+:::
+
+{{< include content/example_submission.md >}}

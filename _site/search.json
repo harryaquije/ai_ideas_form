@@ -1,0 +1,527 @@
+[
+  {
+    "objectID": "scoring.html",
+    "href": "scoring.html",
+    "title": "Scoring framework",
+    "section": "",
+    "text": "The scoring framework is intended to help compare ideas consistently. It should support discussion, not replace judgement."
+  },
+  {
+    "objectID": "scoring.html#review-criteria",
+    "href": "scoring.html#review-criteria",
+    "title": "Scoring framework",
+    "section": "Review criteria",
+    "text": "Review criteria\nIdeas can be reviewed using four simple dimensions: impact, feasibility, risk and readiness.\n\n\n\n\n\n\n\n\nCriterion\nWhat to consider\nSuggested scoring\n\n\n\n\nImpact\nHow much value could the idea create for colleagues, clients, efficiency, quality or revenue?\n1 = limited impact, 5 = very high impact\n\n\nFeasibility\nHow realistic is it to test or implement with available data, tools, skills and ownership?\n1 = difficult, 5 = straightforward\n\n\nRisk\nHow significant are the risks around accuracy, confidentiality, bias, governance, client trust or operational use?\n1 = low risk, 5 = high risk\n\n\nReadiness\nHow ready is the idea for a pilot, including data availability, workflow clarity and user need?\n1 = not ready, 5 = ready to test"
+  },
+  {
+    "objectID": "scoring.html#suggested-total-score",
+    "href": "scoring.html#suggested-total-score",
+    "title": "Scoring framework",
+    "section": "Suggested total score",
+    "text": "Suggested total score\nBecause higher risk should reduce the priority score, one simple approach is:\ntotal_score = impact_score + feasibility_score + readiness_score + (6 - risk_score)\nThis keeps the total score on a simple 4-20 scale, where higher scores indicate ideas that may be stronger candidates for review or testing."
+  },
+  {
+    "objectID": "scoring.html#how-to-use-the-score",
+    "href": "scoring.html#how-to-use-the-score",
+    "title": "Scoring framework",
+    "section": "How to use the score",
+    "text": "How to use the score\nThe score should be a guide rather than a final decision. It can help identify:\n\nQuick wins that could be tested soon\nLarger opportunities that may need further planning\nIdeas that require better data, clearer ownership or stronger governance\nAreas where colleagues are already experimenting and where shared learning would help"
+  },
+  {
+    "objectID": "scoring.html#csv-template",
+    "href": "scoring.html#csv-template",
+    "title": "Scoring framework",
+    "section": "CSV template",
+    "text": "CSV template\nA simple scoring template is available here:\nDownload the scoring CSV template"
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "AI Ideas Form",
+    "section": "",
+    "text": "This internal site explains the AI ideas process, gives colleagues a clear route to submit suggestions, and shows how ideas can later be reviewed."
+  },
+  {
+    "objectID": "index.html#from-idea-to-review",
+    "href": "index.html#from-idea-to-review",
+    "title": "AI Ideas Form",
+    "section": "From idea to review",
+    "text": "From idea to review\n\n\n\n\n\nflowchart LR\n  A[\"Spot a practical problem\"] --&gt; B[\"Submit an idea\"]\n  B --&gt; C[\"Collect in a shared repository\"]\n  C --&gt; D[\"Review impact, feasibility, risk and readiness\"]\n  D --&gt; E[\"Prioritise pilots and shared learning\"]"
+  },
+  {
+    "objectID": "index.html#helping-gsma-intelligence-identify-practical-ai-opportunities",
+    "href": "index.html#helping-gsma-intelligence-identify-practical-ai-opportunities",
+    "title": "AI Ideas Form",
+    "section": "Helping GSMA Intelligence identify practical AI opportunities",
+    "text": "Helping GSMA Intelligence identify practical AI opportunities\nAI can create value when it is applied to the right problems. Some of these opportunities are visible from a strategic level, but many of the best ideas are likely to come from the people closest to the work: analysts, economists, sales teams, marketing colleagues and others who understand the day-to-day problems, bottlenecks, client needs and repeated tasks.\nThis form is designed to help us capture those ideas in a simple and structured way.\nThe goal is not to ask for fully developed technical proposals. The goal is to collect practical suggestions from across the team, understand where AI could add value, and build a repository of ideas that can later be reviewed, ranked and tested.\nSome ideas may be quick wins. Others may require more data, tools, governance or investment. Both are useful. At this stage, we are interested in understanding the problem, the potential value, the resources required and the risks we should consider."
+  },
+  {
+    "objectID": "index.html#what-do-we-mean-by-ai",
+    "href": "index.html#what-do-we-mean-by-ai",
+    "title": "AI Ideas Form",
+    "section": "What do we mean by AI?",
+    "text": "What do we mean by AI?\nFor this exercise, it is useful to distinguish between two broad types of AI.\n\nPredictive AI\nPredictive AI uses data to identify patterns and estimate what is likely to happen next. It is most useful when there is historical data, repeated decisions, and a clear outcome to predict.\nExamples:\n\nPredicting which clients may be interested in a product or service\nForecasting demand for a report, dataset or market topic\nIdentifying which countries, sectors or technologies are likely to need attention\nPrioritising leads, risks, requests or opportunities\n\nPredictive AI is mainly about improving decision-making. It can improve speed, precision, or both.\n\n\nGenerative AI\nGenerative AI creates, summarises, transforms or explains content. It is useful for tasks involving text, code, charts, presentations, images, audio, or structured outputs.\nExamples:\n\nDrafting summaries, emails, reports or slide outlines\nAnswering questions using internal research\nCreating client-ready narratives from data\nSummarising market developments\nHelping analysts write code, clean data or explain results\n\nGenerative AI is mainly about improving content creation and knowledge work. It can improve speed, persuasion, clarity and consistency, but it also needs careful review when accuracy matters.\n\n\nBoth predictive and generative AI\nSome ideas may combine both.\nExample:\nA system predicts which clients are most likely to be interested in a topic, and then generates a short tailored briefing for the sales team.\nAnother example:\nA model identifies emerging telecoms trends from platform usage and market signals, and then generates a first draft of a short insight note for analyst review."
+  },
+  {
+    "objectID": "index.html#what-makes-a-good-ai-idea",
+    "href": "index.html#what-makes-a-good-ai-idea",
+    "title": "AI Ideas Form",
+    "section": "What makes a good AI idea?",
+    "text": "What makes a good AI idea?\nA good AI idea does not need to be technically complex. It should be clear about:\n\nThe problem or workflow being improved\nWho would benefit\nWhat data or information would be needed\nWhat value the idea could create\nWhat risks or constraints need to be managed\nWhether a human should review the AI output\n\nThe best ideas are often practical, specific and connected to real work."
+  },
+  {
+    "objectID": "index.html#what-happens-after-submission",
+    "href": "index.html#what-happens-after-submission",
+    "title": "AI Ideas Form",
+    "section": "What happens after submission?",
+    "text": "What happens after submission?\nThe AI team will collect ideas into a shared repository. We will review them using a simple scoring framework based on impact, feasibility, risk and readiness.\nThis will help us identify:\n\nQuick wins that could be tested soon\nLarger opportunities that may need further planning\nIdeas that require better data, clearer ownership or stronger governance\nAreas where colleagues are already experimenting and where shared learning would help\n\nThe aim is to create a safe and constructive way to move from scattered AI experimentation to a more coordinated pipeline of AI opportunities for GSMA Intelligence."
+  },
+  {
+    "objectID": "example.html",
+    "href": "example.html",
+    "title": "Example submission",
+    "section": "",
+    "text": "This example shows the type of practical, specific submission that would be helpful. It is not intended to be a perfect technical proposal."
+  },
+  {
+    "objectID": "example.html#idea-in-one-sentence",
+    "href": "example.html#idea-in-one-sentence",
+    "title": "Example submission",
+    "section": "1. Idea in one sentence",
+    "text": "1. Idea in one sentence\nUse AI to help identify and prioritise emerging telecoms topics that may be worth covering in GSMA Intelligence snapshots, reports, podcasts or client briefings."
+  },
+  {
+    "objectID": "example.html#the-problem",
+    "href": "example.html#the-problem",
+    "title": "Example submission",
+    "section": "2. The problem",
+    "text": "2. The problem\nChoosing which telecom trends to prioritise is a recurring and commercially relevant decision. It affects customer engagement, GSMA Intelligence’s reputation, and the efficient use of analyst time.\nToday, this decision relies heavily on expert judgement, client conversations, market awareness, platform usage, and internal discussions. This works well, but it can be difficult to combine all these signals consistently. There may also be emerging topics that are gaining client interest but are not yet fully visible through existing editorial planning processes.\nThe aim is not to replace Directors or subject-matter experts. The aim is to support them with a structured, evidence-based shortlist of topics for review."
+  },
+  {
+    "objectID": "example.html#who-would-benefit",
+    "href": "example.html#who-would-benefit",
+    "title": "Example submission",
+    "section": "3. Who would benefit?",
+    "text": "3. Who would benefit?\nAnalysts, economists, Directors, marketing, sales and potentially clients."
+  },
+  {
+    "objectID": "example.html#type-of-ai",
+    "href": "example.html#type-of-ai",
+    "title": "Example submission",
+    "section": "4. Type of AI",
+    "text": "4. Type of AI\nBoth predictive AI and generative AI.\nThe predictive AI component would rank or prioritise telecom topics based on likely relevance or value.\nThe generative AI component would help turn the ranked topics into useful outputs, such as report outlines, podcast scripts, key messages, evidence summaries or audience-specific angles."
+  },
+  {
+    "objectID": "example.html#what-would-the-ai-do",
+    "href": "example.html#what-would-the-ai-do",
+    "title": "Example submission",
+    "section": "5. What would the AI do?",
+    "text": "5. What would the AI do?\nThe system would produce a ranked shortlist of telecom topics that may deserve attention in the coming weeks or months.\nThe predictive AI component could use signals such as:\n\nHistorical engagement with previous reports, blogs, dashboards or datasets\nPlatform search behaviour\nReport downloads and page views\nCustomer segments and business characteristics\nPast content performance\nSales and client feedback\nPrevious research themes\nExternal market developments, where appropriate\n\nDepending on the available data, the model could work in different ways:\n\nA ranking model that scores topics by likely relevance or value\nA classification model that labels topics as high, medium or low priority\nA recommendation model that suggests which topics are best suited for a snapshot, podcast, report or client briefing\nA regression model that predicts expected engagement, downloads or views\n\nBecause future market relevance is uncertain and partly subjective, the best approach would be hybrid. AI would propose a ranked shortlist, and Directors or subject-matter experts would make the final editorial and strategic decision."
+  },
+  {
+    "objectID": "example.html#what-information-or-data-would-the-ai-need",
+    "href": "example.html#what-information-or-data-would-the-ai-need",
+    "title": "Example submission",
+    "section": "6. What information or data would the AI need?",
+    "text": "6. What information or data would the AI need?\nThe system would need access to relevant internal and external signals, such as:\n\nPrevious GSMA Intelligence research outputs\nPlatform usage data\nSearch behaviour\nReport downloads and engagement metrics\nClient questions or feedback\nCustomer segments and business characteristics\nSales conversations or CRM signals, where available and appropriate\nExpert-labelled examples of successful topics\nExternal market signals, where appropriate\n\nA key design question would be how to define the outcome label. A “successful topic” could be measured using one or more of the following:\n\nCustomer engagement\nDownloads\nViews\nSurvey feedback\nClient follow-up\nSales conversations\nDirector or expert approval\nRelevance to strategic priorities\n\nDefining this label clearly would be essential for designing and evaluating the predictive model."
+  },
+  {
+    "objectID": "example.html#frequency-and-scale",
+    "href": "example.html#frequency-and-scale",
+    "title": "Example submission",
+    "section": "7. Frequency and scale",
+    "text": "7. Frequency and scale\nWeekly.\nThe system could produce a short ranked list of suggested topics for editorial or commercial review."
+  },
+  {
+    "objectID": "example.html#expected-benefits",
+    "href": "example.html#expected-benefits",
+    "title": "Example submission",
+    "section": "8. Expected benefits",
+    "text": "8. Expected benefits\nThis could help GSMA Intelligence:\n\nImprove topic selection\nUse analyst time more efficiently\nIdentify emerging client needs earlier\nSupport editorial planning\nStrengthen links between research, sales and marketing\nMake better use of data already available across the organisation\nImprove customer engagement and perceived relevance"
+  },
+  {
+    "objectID": "example.html#risks-and-concerns",
+    "href": "example.html#risks-and-concerns",
+    "title": "Example submission",
+    "section": "9. Risks and concerns",
+    "text": "9. Risks and concerns\nThe main risk is that the system could overstate the relevance of a topic, miss important context, or favour topics that performed well historically but are less strategically important in the future.\nThere may also be data access, confidentiality and governance issues depending on the sources used.\nFor these reasons, this should not be a fully automated decision. Human review would be essential."
+  },
+  {
+    "objectID": "example.html#human-review",
+    "href": "example.html#human-review",
+    "title": "Example submission",
+    "section": "10. Human review",
+    "text": "10. Human review\nYes. The system should remain human-in-the-loop.\nAI would suggest and rank topics, but Directors, analysts and subject-matter experts would make the final decision on whether to proceed and what type of output is appropriate."
+  },
+  {
+    "objectID": "example.html#resources-needed",
+    "href": "example.html#resources-needed",
+    "title": "Example submission",
+    "section": "11. Resources needed",
+    "text": "11. Resources needed\nA pilot would require:\n\nAccess to relevant engagement and platform data\nA small labelled dataset of previous topics and outcomes\nInput from analysts, Directors, sales and marketing\nBasic modelling support\nA review process to compare AI suggestions with expert judgement\nClear governance around data access and use"
+  },
+  {
+    "objectID": "example.html#how-easy-would-it-be-to-test",
+    "href": "example.html#how-easy-would-it-be-to-test",
+    "title": "Example submission",
+    "section": "12. How easy would it be to test?",
+    "text": "12. How easy would it be to test?\nA simple pilot could be tested in 1-3 months, depending on data availability.\nA first version could start manually, using a small dataset of previous topics, engagement metrics and expert ratings. The output could be a ranked shortlist reviewed by analysts and Directors."
+  },
+  {
+    "objectID": "example.html#optional-scoring",
+    "href": "example.html#optional-scoring",
+    "title": "Example submission",
+    "section": "13. Optional scoring",
+    "text": "13. Optional scoring\n\n\n\nDimension\nScore\n\n\n\n\nPotential impact\n4\n\n\nFeasibility\n3\n\n\nRisk level\n3\n\n\nReadiness\n3"
+  },
+  {
+    "objectID": "content/form_questions.html",
+    "href": "content/form_questions.html",
+    "title": "GSMA Intelligence AI Ideas Form",
+    "section": "",
+    "text": "Thank you for sharing an idea. You do not need to be an AI expert to complete this form. We are looking for practical opportunities where AI could help improve the way we work, support clients, create better outputs, or reduce repetitive tasks.\nPlease answer as much as you can. It is fine to write “not sure” where needed.\n\n\nName\n[Short answer]\nTeam or function\n[Short answer]\nEmail\n[Short answer]\n\n\n\nWhat would you like AI to help with?\nExample: “Use AI to summarise client questions and suggest relevant GSMA Intelligence research.”\n[Short paragraph]\n\n\n\nWhat problem, bottleneck or opportunity are you trying to address?\nThink about tasks that are slow, repetitive, difficult, costly, inconsistent, or where we may be missing opportunities.\n[Long paragraph]\n\n\n\nWho would use or benefit from this idea?\nSelect all that apply.\n\nAnalysts / economists\nData team\nSales\nMarketing\nProduct\nLeadership\nClients\nOther: [please specify]\n\n\n\n\nWhat type of AI do you think this idea needs?\n\nPredictive AI: predicting, forecasting, classifying or prioritising\nGenerative AI: creating, summarising, drafting, explaining or transforming content\nBoth predictive and generative AI\nNot sure\n\n\n\n\nDescribe the task in simple terms.\nFor example: predict demand, prioritise leads, summarise reports, draft emails, generate charts, answer questions, clean data, write code, classify requests.\n[Long paragraph]\n\n\n\nWhat information would the AI need to work well?\nExamples: internal reports, datasets, CRM data, client questions, usage data, emails, documents, dashboards, previous research, expert knowledge, public sources.\n[Long paragraph]\nDo you know if this information is available and accessible?\n\nYes\nPartly\nNo\nNot sure\n\n\n\n\nHow often would this be used?\n\nDaily\nWeekly\nMonthly\nAd hoc\nNot sure\n\nRoughly how many times would this task happen?\nExample: 10 times per week, 100 client questions per month, one report per quarter.\n[Short answer]\n\n\n\nWhat benefits could this create?\nSelect all that apply.\n\nSave time\nImprove quality\nImprove consistency\nReduce costs\nIncrease revenue\nImprove client service\nSupport sales or marketing\nImprove internal knowledge sharing\nCreate a new product or service\nOther: [please specify]\n\nPlease explain the expected benefit in your own words.\n[Long paragraph]\n\n\n\nWhat could go wrong if the AI output is incorrect, incomplete or inappropriate?\nExamples: inaccurate information, client reputation, confidentiality, copyright, bias, compliance, poor decisions, duplicated work.\n[Long paragraph]\n\n\n\nWould a human need to review the AI output before it is used?\n\nYes, always\nYes, at least at the beginning\nSometimes\nNo\nNot sure\n\nWho would be the best person or team to review it?\n[Short answer]\n\n\n\nWhat would be needed to test this idea?\nSelect all that apply.\n\nAccess to data\nSupport from IT\nAI tools or licences\nAnalyst / economist review\nSales or marketing input\nClient feedback\nBudget\nGovernance or approval\nNot sure\nOther: [please specify]\n\n\n\n\nHow quickly do you think we could test a simple version?\n\nLess than 1 month\n1-3 months\nMore than 3 months\nNot sure\n\n\n\n\nIs there anything else we should know about this idea?\n[Long paragraph]"
+  },
+  {
+    "objectID": "content/form_questions.html#your-details",
+    "href": "content/form_questions.html#your-details",
+    "title": "GSMA Intelligence AI Ideas Form",
+    "section": "",
+    "text": "Name\n[Short answer]\nTeam or function\n[Short answer]\nEmail\n[Short answer]"
+  },
+  {
+    "objectID": "content/form_questions.html#your-idea-in-one-sentence",
+    "href": "content/form_questions.html#your-idea-in-one-sentence",
+    "title": "GSMA Intelligence AI Ideas Form",
+    "section": "",
+    "text": "What would you like AI to help with?\nExample: “Use AI to summarise client questions and suggest relevant GSMA Intelligence research.”\n[Short paragraph]"
+  },
+  {
+    "objectID": "content/form_questions.html#the-problem",
+    "href": "content/form_questions.html#the-problem",
+    "title": "GSMA Intelligence AI Ideas Form",
+    "section": "",
+    "text": "What problem, bottleneck or opportunity are you trying to address?\nThink about tasks that are slow, repetitive, difficult, costly, inconsistent, or where we may be missing opportunities.\n[Long paragraph]"
+  },
+  {
+    "objectID": "content/form_questions.html#who-would-benefit",
+    "href": "content/form_questions.html#who-would-benefit",
+    "title": "GSMA Intelligence AI Ideas Form",
+    "section": "",
+    "text": "Who would use or benefit from this idea?\nSelect all that apply.\n\nAnalysts / economists\nData team\nSales\nMarketing\nProduct\nLeadership\nClients\nOther: [please specify]"
+  },
+  {
+    "objectID": "content/form_questions.html#type-of-ai",
+    "href": "content/form_questions.html#type-of-ai",
+    "title": "GSMA Intelligence AI Ideas Form",
+    "section": "",
+    "text": "What type of AI do you think this idea needs?\n\nPredictive AI: predicting, forecasting, classifying or prioritising\nGenerative AI: creating, summarising, drafting, explaining or transforming content\nBoth predictive and generative AI\nNot sure"
+  },
+  {
+    "objectID": "content/form_questions.html#what-would-the-ai-do",
+    "href": "content/form_questions.html#what-would-the-ai-do",
+    "title": "GSMA Intelligence AI Ideas Form",
+    "section": "",
+    "text": "Describe the task in simple terms.\nFor example: predict demand, prioritise leads, summarise reports, draft emails, generate charts, answer questions, clean data, write code, classify requests.\n[Long paragraph]"
+  },
+  {
+    "objectID": "content/form_questions.html#information-or-data-needed",
+    "href": "content/form_questions.html#information-or-data-needed",
+    "title": "GSMA Intelligence AI Ideas Form",
+    "section": "",
+    "text": "What information would the AI need to work well?\nExamples: internal reports, datasets, CRM data, client questions, usage data, emails, documents, dashboards, previous research, expert knowledge, public sources.\n[Long paragraph]\nDo you know if this information is available and accessible?\n\nYes\nPartly\nNo\nNot sure"
+  },
+  {
+    "objectID": "content/form_questions.html#frequency-and-scale",
+    "href": "content/form_questions.html#frequency-and-scale",
+    "title": "GSMA Intelligence AI Ideas Form",
+    "section": "",
+    "text": "How often would this be used?\n\nDaily\nWeekly\nMonthly\nAd hoc\nNot sure\n\nRoughly how many times would this task happen?\nExample: 10 times per week, 100 client questions per month, one report per quarter.\n[Short answer]"
+  },
+  {
+    "objectID": "content/form_questions.html#expected-benefits",
+    "href": "content/form_questions.html#expected-benefits",
+    "title": "GSMA Intelligence AI Ideas Form",
+    "section": "",
+    "text": "What benefits could this create?\nSelect all that apply.\n\nSave time\nImprove quality\nImprove consistency\nReduce costs\nIncrease revenue\nImprove client service\nSupport sales or marketing\nImprove internal knowledge sharing\nCreate a new product or service\nOther: [please specify]\n\nPlease explain the expected benefit in your own words.\n[Long paragraph]"
+  },
+  {
+    "objectID": "content/form_questions.html#risks-and-concerns",
+    "href": "content/form_questions.html#risks-and-concerns",
+    "title": "GSMA Intelligence AI Ideas Form",
+    "section": "",
+    "text": "What could go wrong if the AI output is incorrect, incomplete or inappropriate?\nExamples: inaccurate information, client reputation, confidentiality, copyright, bias, compliance, poor decisions, duplicated work.\n[Long paragraph]"
+  },
+  {
+    "objectID": "content/form_questions.html#human-review",
+    "href": "content/form_questions.html#human-review",
+    "title": "GSMA Intelligence AI Ideas Form",
+    "section": "",
+    "text": "Would a human need to review the AI output before it is used?\n\nYes, always\nYes, at least at the beginning\nSometimes\nNo\nNot sure\n\nWho would be the best person or team to review it?\n[Short answer]"
+  },
+  {
+    "objectID": "content/form_questions.html#resources-needed",
+    "href": "content/form_questions.html#resources-needed",
+    "title": "GSMA Intelligence AI Ideas Form",
+    "section": "",
+    "text": "What would be needed to test this idea?\nSelect all that apply.\n\nAccess to data\nSupport from IT\nAI tools or licences\nAnalyst / economist review\nSales or marketing input\nClient feedback\nBudget\nGovernance or approval\nNot sure\nOther: [please specify]"
+  },
+  {
+    "objectID": "content/form_questions.html#how-easy-would-it-be-to-test",
+    "href": "content/form_questions.html#how-easy-would-it-be-to-test",
+    "title": "GSMA Intelligence AI Ideas Form",
+    "section": "",
+    "text": "How quickly do you think we could test a simple version?\n\nLess than 1 month\n1-3 months\nMore than 3 months\nNot sure"
+  },
+  {
+    "objectID": "content/form_questions.html#anything-else",
+    "href": "content/form_questions.html#anything-else",
+    "title": "GSMA Intelligence AI Ideas Form",
+    "section": "",
+    "text": "Is there anything else we should know about this idea?\n[Long paragraph]"
+  },
+  {
+    "objectID": "content/example_submission.html",
+    "href": "content/example_submission.html",
+    "title": "AI-assisted telecom topic prioritisation",
+    "section": "",
+    "text": "Use AI to help identify and prioritise emerging telecoms topics that may be worth covering in GSMA Intelligence snapshots, reports, podcasts or client briefings.\n\n\n\nChoosing which telecom trends to prioritise is a recurring and commercially relevant decision. It affects customer engagement, GSMA Intelligence’s reputation, and the efficient use of analyst time.\nToday, this decision relies heavily on expert judgement, client conversations, market awareness, platform usage, and internal discussions. This works well, but it can be difficult to combine all these signals consistently. There may also be emerging topics that are gaining client interest but are not yet fully visible through existing editorial planning processes.\nThe aim is not to replace Directors or subject-matter experts. The aim is to support them with a structured, evidence-based shortlist of topics for review.\n\n\n\nAnalysts, economists, Directors, marketing, sales and potentially clients.\n\n\n\nBoth predictive AI and generative AI.\nThe predictive AI component would rank or prioritise telecom topics based on likely relevance or value.\nThe generative AI component would help turn the ranked topics into useful outputs, such as report outlines, podcast scripts, key messages, evidence summaries or audience-specific angles.\n\n\n\nThe system would produce a ranked shortlist of telecom topics that may deserve attention in the coming weeks or months.\nThe predictive AI component could use signals such as:\n\nHistorical engagement with previous reports, blogs, dashboards or datasets\nPlatform search behaviour\nReport downloads and page views\nCustomer segments and business characteristics\nPast content performance\nSales and client feedback\nPrevious research themes\nExternal market developments, where appropriate\n\nDepending on the available data, the model could work in different ways:\n\nA ranking model that scores topics by likely relevance or value\nA classification model that labels topics as high, medium or low priority\nA recommendation model that suggests which topics are best suited for a snapshot, podcast, report or client briefing\nA regression model that predicts expected engagement, downloads or views\n\nBecause future market relevance is uncertain and partly subjective, the best approach would be hybrid. AI would propose a ranked shortlist, and Directors or subject-matter experts would make the final editorial and strategic decision.\n\n\n\nThe system would need access to relevant internal and external signals, such as:\n\nPrevious GSMA Intelligence research outputs\nPlatform usage data\nSearch behaviour\nReport downloads and engagement metrics\nClient questions or feedback\nCustomer segments and business characteristics\nSales conversations or CRM signals, where available and appropriate\nExpert-labelled examples of successful topics\nExternal market signals, where appropriate\n\nA key design question would be how to define the outcome label. A “successful topic” could be measured using one or more of the following:\n\nCustomer engagement\nDownloads\nViews\nSurvey feedback\nClient follow-up\nSales conversations\nDirector or expert approval\nRelevance to strategic priorities\n\nDefining this label clearly would be essential for designing and evaluating the predictive model.\n\n\n\nWeekly.\nThe system could produce a short ranked list of suggested topics for editorial or commercial review.\n\n\n\nThis could help GSMA Intelligence:\n\nImprove topic selection\nUse analyst time more efficiently\nIdentify emerging client needs earlier\nSupport editorial planning\nStrengthen links between research, sales and marketing\nMake better use of data already available across the organisation\nImprove customer engagement and perceived relevance\n\n\n\n\nThe main risk is that the system could overstate the relevance of a topic, miss important context, or favour topics that performed well historically but are less strategically important in the future.\nThere may also be data access, confidentiality and governance issues depending on the sources used.\nFor these reasons, this should not be a fully automated decision. Human review would be essential.\n\n\n\nYes. The system should remain human-in-the-loop.\nAI would suggest and rank topics, but Directors, analysts and subject-matter experts would make the final decision on whether to proceed and what type of output is appropriate.\n\n\n\nA pilot would require:\n\nAccess to relevant engagement and platform data\nA small labelled dataset of previous topics and outcomes\nInput from analysts, Directors, sales and marketing\nBasic modelling support\nA review process to compare AI suggestions with expert judgement\nClear governance around data access and use\n\n\n\n\nA simple pilot could be tested in 1-3 months, depending on data availability.\nA first version could start manually, using a small dataset of previous topics, engagement metrics and expert ratings. The output could be a ranked shortlist reviewed by analysts and Directors.\n\n\n\n\n\n\nDimension\nScore\n\n\n\n\nPotential impact\n4\n\n\nFeasibility\n3\n\n\nRisk level\n3\n\n\nReadiness\n3"
+  },
+  {
+    "objectID": "content/example_submission.html#idea-in-one-sentence",
+    "href": "content/example_submission.html#idea-in-one-sentence",
+    "title": "AI-assisted telecom topic prioritisation",
+    "section": "",
+    "text": "Use AI to help identify and prioritise emerging telecoms topics that may be worth covering in GSMA Intelligence snapshots, reports, podcasts or client briefings."
+  },
+  {
+    "objectID": "content/example_submission.html#the-problem",
+    "href": "content/example_submission.html#the-problem",
+    "title": "AI-assisted telecom topic prioritisation",
+    "section": "",
+    "text": "Choosing which telecom trends to prioritise is a recurring and commercially relevant decision. It affects customer engagement, GSMA Intelligence’s reputation, and the efficient use of analyst time.\nToday, this decision relies heavily on expert judgement, client conversations, market awareness, platform usage, and internal discussions. This works well, but it can be difficult to combine all these signals consistently. There may also be emerging topics that are gaining client interest but are not yet fully visible through existing editorial planning processes.\nThe aim is not to replace Directors or subject-matter experts. The aim is to support them with a structured, evidence-based shortlist of topics for review."
+  },
+  {
+    "objectID": "content/example_submission.html#who-would-benefit",
+    "href": "content/example_submission.html#who-would-benefit",
+    "title": "AI-assisted telecom topic prioritisation",
+    "section": "",
+    "text": "Analysts, economists, Directors, marketing, sales and potentially clients."
+  },
+  {
+    "objectID": "content/example_submission.html#type-of-ai",
+    "href": "content/example_submission.html#type-of-ai",
+    "title": "AI-assisted telecom topic prioritisation",
+    "section": "",
+    "text": "Both predictive AI and generative AI.\nThe predictive AI component would rank or prioritise telecom topics based on likely relevance or value.\nThe generative AI component would help turn the ranked topics into useful outputs, such as report outlines, podcast scripts, key messages, evidence summaries or audience-specific angles."
+  },
+  {
+    "objectID": "content/example_submission.html#what-would-the-ai-do",
+    "href": "content/example_submission.html#what-would-the-ai-do",
+    "title": "AI-assisted telecom topic prioritisation",
+    "section": "",
+    "text": "The system would produce a ranked shortlist of telecom topics that may deserve attention in the coming weeks or months.\nThe predictive AI component could use signals such as:\n\nHistorical engagement with previous reports, blogs, dashboards or datasets\nPlatform search behaviour\nReport downloads and page views\nCustomer segments and business characteristics\nPast content performance\nSales and client feedback\nPrevious research themes\nExternal market developments, where appropriate\n\nDepending on the available data, the model could work in different ways:\n\nA ranking model that scores topics by likely relevance or value\nA classification model that labels topics as high, medium or low priority\nA recommendation model that suggests which topics are best suited for a snapshot, podcast, report or client briefing\nA regression model that predicts expected engagement, downloads or views\n\nBecause future market relevance is uncertain and partly subjective, the best approach would be hybrid. AI would propose a ranked shortlist, and Directors or subject-matter experts would make the final editorial and strategic decision."
+  },
+  {
+    "objectID": "content/example_submission.html#what-information-or-data-would-the-ai-need",
+    "href": "content/example_submission.html#what-information-or-data-would-the-ai-need",
+    "title": "AI-assisted telecom topic prioritisation",
+    "section": "",
+    "text": "The system would need access to relevant internal and external signals, such as:\n\nPrevious GSMA Intelligence research outputs\nPlatform usage data\nSearch behaviour\nReport downloads and engagement metrics\nClient questions or feedback\nCustomer segments and business characteristics\nSales conversations or CRM signals, where available and appropriate\nExpert-labelled examples of successful topics\nExternal market signals, where appropriate\n\nA key design question would be how to define the outcome label. A “successful topic” could be measured using one or more of the following:\n\nCustomer engagement\nDownloads\nViews\nSurvey feedback\nClient follow-up\nSales conversations\nDirector or expert approval\nRelevance to strategic priorities\n\nDefining this label clearly would be essential for designing and evaluating the predictive model."
+  },
+  {
+    "objectID": "content/example_submission.html#frequency-and-scale",
+    "href": "content/example_submission.html#frequency-and-scale",
+    "title": "AI-assisted telecom topic prioritisation",
+    "section": "",
+    "text": "Weekly.\nThe system could produce a short ranked list of suggested topics for editorial or commercial review."
+  },
+  {
+    "objectID": "content/example_submission.html#expected-benefits",
+    "href": "content/example_submission.html#expected-benefits",
+    "title": "AI-assisted telecom topic prioritisation",
+    "section": "",
+    "text": "This could help GSMA Intelligence:\n\nImprove topic selection\nUse analyst time more efficiently\nIdentify emerging client needs earlier\nSupport editorial planning\nStrengthen links between research, sales and marketing\nMake better use of data already available across the organisation\nImprove customer engagement and perceived relevance"
+  },
+  {
+    "objectID": "content/example_submission.html#risks-and-concerns",
+    "href": "content/example_submission.html#risks-and-concerns",
+    "title": "AI-assisted telecom topic prioritisation",
+    "section": "",
+    "text": "The main risk is that the system could overstate the relevance of a topic, miss important context, or favour topics that performed well historically but are less strategically important in the future.\nThere may also be data access, confidentiality and governance issues depending on the sources used.\nFor these reasons, this should not be a fully automated decision. Human review would be essential."
+  },
+  {
+    "objectID": "content/example_submission.html#human-review",
+    "href": "content/example_submission.html#human-review",
+    "title": "AI-assisted telecom topic prioritisation",
+    "section": "",
+    "text": "Yes. The system should remain human-in-the-loop.\nAI would suggest and rank topics, but Directors, analysts and subject-matter experts would make the final decision on whether to proceed and what type of output is appropriate."
+  },
+  {
+    "objectID": "content/example_submission.html#resources-needed",
+    "href": "content/example_submission.html#resources-needed",
+    "title": "AI-assisted telecom topic prioritisation",
+    "section": "",
+    "text": "A pilot would require:\n\nAccess to relevant engagement and platform data\nA small labelled dataset of previous topics and outcomes\nInput from analysts, Directors, sales and marketing\nBasic modelling support\nA review process to compare AI suggestions with expert judgement\nClear governance around data access and use"
+  },
+  {
+    "objectID": "content/example_submission.html#how-easy-would-it-be-to-test",
+    "href": "content/example_submission.html#how-easy-would-it-be-to-test",
+    "title": "AI-assisted telecom topic prioritisation",
+    "section": "",
+    "text": "A simple pilot could be tested in 1-3 months, depending on data availability.\nA first version could start manually, using a small dataset of previous topics, engagement metrics and expert ratings. The output could be a ranked shortlist reviewed by analysts and Directors."
+  },
+  {
+    "objectID": "content/example_submission.html#optional-scoring",
+    "href": "content/example_submission.html#optional-scoring",
+    "title": "AI-assisted telecom topic prioritisation",
+    "section": "",
+    "text": "Dimension\nScore\n\n\n\n\nPotential impact\n4\n\n\nFeasibility\n3\n\n\nRisk level\n3\n\n\nReadiness\n3"
+  },
+  {
+    "objectID": "content/one_pager.html",
+    "href": "content/one_pager.html",
+    "title": "GSMA Intelligence AI Ideas Form",
+    "section": "",
+    "text": "AI can create value when it is applied to the right problems. Some of these opportunities are visible from a strategic level, but many of the best ideas are likely to come from the people closest to the work: analysts, economists, sales teams, marketing colleagues and others who understand the day-to-day problems, bottlenecks, client needs and repeated tasks.\nThis form is designed to help us capture those ideas in a simple and structured way.\nThe goal is not to ask for fully developed technical proposals. The goal is to collect practical suggestions from across the team, understand where AI could add value, and build a repository of ideas that can later be reviewed, ranked and tested.\nSome ideas may be quick wins. Others may require more data, tools, governance or investment. Both are useful. At this stage, we are interested in understanding the problem, the potential value, the resources required and the risks we should consider."
+  },
+  {
+    "objectID": "content/one_pager.html#helping-gsma-intelligence-identify-practical-ai-opportunities",
+    "href": "content/one_pager.html#helping-gsma-intelligence-identify-practical-ai-opportunities",
+    "title": "GSMA Intelligence AI Ideas Form",
+    "section": "",
+    "text": "AI can create value when it is applied to the right problems. Some of these opportunities are visible from a strategic level, but many of the best ideas are likely to come from the people closest to the work: analysts, economists, sales teams, marketing colleagues and others who understand the day-to-day problems, bottlenecks, client needs and repeated tasks.\nThis form is designed to help us capture those ideas in a simple and structured way.\nThe goal is not to ask for fully developed technical proposals. The goal is to collect practical suggestions from across the team, understand where AI could add value, and build a repository of ideas that can later be reviewed, ranked and tested.\nSome ideas may be quick wins. Others may require more data, tools, governance or investment. Both are useful. At this stage, we are interested in understanding the problem, the potential value, the resources required and the risks we should consider."
+  },
+  {
+    "objectID": "content/one_pager.html#what-do-we-mean-by-ai",
+    "href": "content/one_pager.html#what-do-we-mean-by-ai",
+    "title": "GSMA Intelligence AI Ideas Form",
+    "section": "What do we mean by AI?",
+    "text": "What do we mean by AI?\nFor this exercise, it is useful to distinguish between two broad types of AI.\n\nPredictive AI\nPredictive AI uses data to identify patterns and estimate what is likely to happen next. It is most useful when there is historical data, repeated decisions, and a clear outcome to predict.\nExamples:\n\nPredicting which clients may be interested in a product or service\nForecasting demand for a report, dataset or market topic\nIdentifying which countries, sectors or technologies are likely to need attention\nPrioritising leads, risks, requests or opportunities\n\nPredictive AI is mainly about improving decision-making. It can improve speed, precision, or both.\n\n\nGenerative AI\nGenerative AI creates, summarises, transforms or explains content. It is useful for tasks involving text, code, charts, presentations, images, audio, or structured outputs.\nExamples:\n\nDrafting summaries, emails, reports or slide outlines\nAnswering questions using internal research\nCreating client-ready narratives from data\nSummarising market developments\nHelping analysts write code, clean data or explain results\n\nGenerative AI is mainly about improving content creation and knowledge work. It can improve speed, persuasion, clarity and consistency, but it also needs careful review when accuracy matters.\n\n\nBoth predictive and generative AI\nSome ideas may combine both.\nExample:\nA system predicts which clients are most likely to be interested in a topic, and then generates a short tailored briefing for the sales team.\nAnother example:\nA model identifies emerging telecoms trends from platform usage and market signals, and then generates a first draft of a short insight note for analyst review."
+  },
+  {
+    "objectID": "content/one_pager.html#what-makes-a-good-ai-idea",
+    "href": "content/one_pager.html#what-makes-a-good-ai-idea",
+    "title": "GSMA Intelligence AI Ideas Form",
+    "section": "What makes a good AI idea?",
+    "text": "What makes a good AI idea?\nA good AI idea does not need to be technically complex. It should be clear about:\n\nThe problem or workflow being improved\nWho would benefit\nWhat data or information would be needed\nWhat value the idea could create\nWhat risks or constraints need to be managed\nWhether a human should review the AI output\n\nThe best ideas are often practical, specific and connected to real work."
+  },
+  {
+    "objectID": "content/one_pager.html#what-happens-after-submission",
+    "href": "content/one_pager.html#what-happens-after-submission",
+    "title": "GSMA Intelligence AI Ideas Form",
+    "section": "What happens after submission?",
+    "text": "What happens after submission?\nThe AI team will collect ideas into a shared repository. We will review them using a simple scoring framework based on impact, feasibility, risk and readiness.\nThis will help us identify:\n\nQuick wins that could be tested soon\nLarger opportunities that may need further planning\nIdeas that require better data, clearer ownership or stronger governance\nAreas where colleagues are already experimenting and where shared learning would help\n\nThe aim is to create a safe and constructive way to move from scattered AI experimentation to a more coordinated pipeline of AI opportunities for GSMA Intelligence."
+  },
+  {
+    "objectID": "form.html",
+    "href": "form.html",
+    "title": "Submit an idea",
+    "section": "",
+    "text": "Use this form to share a practical idea for where AI could help GSMA Intelligence work better, faster or with greater impact. The idea does not need to be technically complete."
+  },
+  {
+    "objectID": "form.html#your-details",
+    "href": "form.html#your-details",
+    "title": "Submit an idea",
+    "section": "1. Your details",
+    "text": "1. Your details\nName\n[Short answer]\nTeam or function\n[Short answer]\nEmail\n[Short answer]"
+  },
+  {
+    "objectID": "form.html#your-idea-in-one-sentence",
+    "href": "form.html#your-idea-in-one-sentence",
+    "title": "Submit an idea",
+    "section": "2. Your idea in one sentence",
+    "text": "2. Your idea in one sentence\nWhat would you like AI to help with?\nExample: “Use AI to summarise client questions and suggest relevant GSMA Intelligence research.”\n[Short paragraph]"
+  },
+  {
+    "objectID": "form.html#the-problem",
+    "href": "form.html#the-problem",
+    "title": "Submit an idea",
+    "section": "3. The problem",
+    "text": "3. The problem\nWhat problem, bottleneck or opportunity are you trying to address?\nThink about tasks that are slow, repetitive, difficult, costly, inconsistent, or where we may be missing opportunities.\n[Long paragraph]"
+  },
+  {
+    "objectID": "form.html#who-would-benefit",
+    "href": "form.html#who-would-benefit",
+    "title": "Submit an idea",
+    "section": "4. Who would benefit?",
+    "text": "4. Who would benefit?\nWho would use or benefit from this idea?\nSelect all that apply.\n\nAnalysts / economists\nData team\nSales\nMarketing\nProduct\nLeadership\nClients\nOther: [please specify]"
+  },
+  {
+    "objectID": "form.html#type-of-ai",
+    "href": "form.html#type-of-ai",
+    "title": "Submit an idea",
+    "section": "5. Type of AI",
+    "text": "5. Type of AI\nWhat type of AI do you think this idea needs?\n\nPredictive AI: predicting, forecasting, classifying or prioritising\nGenerative AI: creating, summarising, drafting, explaining or transforming content\nBoth predictive and generative AI\nNot sure"
+  },
+  {
+    "objectID": "form.html#what-would-the-ai-do",
+    "href": "form.html#what-would-the-ai-do",
+    "title": "Submit an idea",
+    "section": "6. What would the AI do?",
+    "text": "6. What would the AI do?\nDescribe the task in simple terms.\nFor example: predict demand, prioritise leads, summarise reports, draft emails, generate charts, answer questions, clean data, write code, classify requests.\n[Long paragraph]"
+  },
+  {
+    "objectID": "form.html#information-or-data-needed",
+    "href": "form.html#information-or-data-needed",
+    "title": "Submit an idea",
+    "section": "7. Information or data needed",
+    "text": "7. Information or data needed\nWhat information would the AI need to work well?\nExamples: internal reports, datasets, CRM data, client questions, usage data, emails, documents, dashboards, previous research, expert knowledge, public sources.\n[Long paragraph]\nDo you know if this information is available and accessible?\n\nYes\nPartly\nNo\nNot sure"
+  },
+  {
+    "objectID": "form.html#frequency-and-scale",
+    "href": "form.html#frequency-and-scale",
+    "title": "Submit an idea",
+    "section": "8. Frequency and scale",
+    "text": "8. Frequency and scale\nHow often would this be used?\n\nDaily\nWeekly\nMonthly\nAd hoc\nNot sure\n\nRoughly how many times would this task happen?\nExample: 10 times per week, 100 client questions per month, one report per quarter.\n[Short answer]"
+  },
+  {
+    "objectID": "form.html#expected-benefits",
+    "href": "form.html#expected-benefits",
+    "title": "Submit an idea",
+    "section": "9. Expected benefits",
+    "text": "9. Expected benefits\nWhat benefits could this create?\nSelect all that apply.\n\nSave time\nImprove quality\nImprove consistency\nReduce costs\nIncrease revenue\nImprove client service\nSupport sales or marketing\nImprove internal knowledge sharing\nCreate a new product or service\nOther: [please specify]\n\nPlease explain the expected benefit in your own words.\n[Long paragraph]"
+  },
+  {
+    "objectID": "form.html#risks-and-concerns",
+    "href": "form.html#risks-and-concerns",
+    "title": "Submit an idea",
+    "section": "10. Risks and concerns",
+    "text": "10. Risks and concerns\nWhat could go wrong if the AI output is incorrect, incomplete or inappropriate?\nExamples: inaccurate information, client reputation, confidentiality, copyright, bias, compliance, poor decisions, duplicated work.\n[Long paragraph]"
+  },
+  {
+    "objectID": "form.html#human-review",
+    "href": "form.html#human-review",
+    "title": "Submit an idea",
+    "section": "11. Human review",
+    "text": "11. Human review\nWould a human need to review the AI output before it is used?\n\nYes, always\nYes, at least at the beginning\nSometimes\nNo\nNot sure\n\nWho would be the best person or team to review it?\n[Short answer]"
+  },
+  {
+    "objectID": "form.html#resources-needed",
+    "href": "form.html#resources-needed",
+    "title": "Submit an idea",
+    "section": "12. Resources needed",
+    "text": "12. Resources needed\nWhat would be needed to test this idea?\nSelect all that apply.\n\nAccess to data\nSupport from IT\nAI tools or licences\nAnalyst / economist review\nSales or marketing input\nClient feedback\nBudget\nGovernance or approval\nNot sure\nOther: [please specify]"
+  },
+  {
+    "objectID": "form.html#how-easy-would-it-be-to-test",
+    "href": "form.html#how-easy-would-it-be-to-test",
+    "title": "Submit an idea",
+    "section": "13. How easy would it be to test?",
+    "text": "13. How easy would it be to test?\nHow quickly do you think we could test a simple version?\n\nLess than 1 month\n1-3 months\nMore than 3 months\nNot sure"
+  },
+  {
+    "objectID": "form.html#anything-else",
+    "href": "form.html#anything-else",
+    "title": "Submit an idea",
+    "section": "14. Anything else?",
+    "text": "14. Anything else?\nIs there anything else we should know about this idea?\n[Long paragraph]"
+  },
+  {
+    "objectID": "prompts/01_codex_build_quarto_site.html",
+    "href": "prompts/01_codex_build_quarto_site.html",
+    "title": "Codex prompt: build the Quarto AI ideas site",
+    "section": "",
+    "text": "Codex prompt: build the Quarto AI ideas site\nBuild or refine a Quarto HTML website for an internal GSMA Intelligence AI Ideas Form.\nImportant:\n\nDo not delete or overwrite the Microsoft Forms iframe in form.qmd.\nPreserve any existing embed code.\nIf editing form.qmd, keep the iframe exactly as it is and only improve the surrounding text or layout.\n\nRequired structure:\n\nREADME.md\n_quarto.yml\nindex.qmd\nform.qmd\nexample.qmd\nscoring.qmd\nstyles.css\ncontent/one_pager.md\ncontent/form_questions.md\ncontent/example_submission.md\ndata/ai_ideas_scoring_template.csv\nprompts/01_codex_build_quarto_site.md\n\nNavigation:\n\nHome\nSubmit an idea\nExample submission\nScoring framework\n\nThe site should help GSMA Intelligence colleagues submit practical ideas for where AI could be applied in their work. The target audience includes analysts, economists, sales, marketing and product colleagues. Many users are not technical, so the tone should be clear, friendly and encouraging.\nThe site should render with:\nquarto render"
+  }
+]

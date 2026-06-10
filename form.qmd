@@ -1,0 +1,19 @@
+---
+title: "Submit an idea"
+description: "Use the embedded Microsoft Form to share a practical AI opportunity."
+toc: true
+---
+
+::: {.page-intro}
+Use this form to share a practical idea for where AI could help GSMA Intelligence work better, faster or with greater impact. The idea does not need to be technically complete.
+:::
+
+::: {.submission-note}
+Before submitting, focus on the problem or workflow, who would benefit, what information might be needed, and where human review would still matter.
+:::
+
+::: {.form-frame}
+<iframe width="640px" height="480px" src="https://forms.office.com/Pages/ResponsePage.aspx?id=gv-kcsP-nUaq-6yCdiFmmYz5UZyA8iVAjvNWIrtt5NlURTJHSjNHVVFIT09SREQ0MDY4UDZJM081QS4u&embed=true" frameborder="0" marginwidth="0" marginheight="0" style="border: none; max-width:100%; max-height:100vh" allowfullscreen webkitallowfullscreen mozallowfullscreen msallowfullscreen> </iframe>
+:::
+
+{{< include content/form_questions.md >}}

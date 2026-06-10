@@ -1,0 +1,44 @@
+---
+title: "Scoring framework"
+description: "A simple way to review, compare and prioritise submitted AI ideas."
+---
+
+::: {.page-intro}
+The scoring framework is intended to help compare ideas consistently. It should support discussion, not replace judgement.
+:::
+
+## Review criteria
+
+Ideas can be reviewed using four simple dimensions: impact, feasibility, risk and readiness.
+
+| Criterion | What to consider | Suggested scoring |
+|---|---|---|
+| Impact | How much value could the idea create for colleagues, clients, efficiency, quality or revenue? | 1 = limited impact, 5 = very high impact |
+| Feasibility | How realistic is it to test or implement with available data, tools, skills and ownership? | 1 = difficult, 5 = straightforward |
+| Risk | How significant are the risks around accuracy, confidentiality, bias, governance, client trust or operational use? | 1 = low risk, 5 = high risk |
+| Readiness | How ready is the idea for a pilot, including data availability, workflow clarity and user need? | 1 = not ready, 5 = ready to test |
+
+## Suggested total score
+
+Because higher risk should reduce the priority score, one simple approach is:
+
+```text
+total_score = impact_score + feasibility_score + readiness_score + (6 - risk_score)
+```
+
+This keeps the total score on a simple 4-20 scale, where higher scores indicate ideas that may be stronger candidates for review or testing.
+
+## How to use the score
+
+The score should be a guide rather than a final decision. It can help identify:
+
+- Quick wins that could be tested soon
+- Larger opportunities that may need further planning
+- Ideas that require better data, clearer ownership or stronger governance
+- Areas where colleagues are already experimenting and where shared learning would help
+
+## CSV template
+
+A simple scoring template is available here:
+
+[Download the scoring CSV template](data/ai_ideas_scoring_template.csv)
